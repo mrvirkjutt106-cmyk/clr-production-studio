@@ -1,0 +1,8 @@
+{
+  "name": "clr-production-studio",
+  "version": "0.1.0",
+  "description": "A coordinated, faceless educational-channel strategy and video-production team for Core Learning Room.",
+  "author": {"name": "Core Learning Room"},
+  "license": "MIT",
+  "keywords": ["education", "youtube", "research", "scriptwriting", "video-production", "multi-agent"]
+}
